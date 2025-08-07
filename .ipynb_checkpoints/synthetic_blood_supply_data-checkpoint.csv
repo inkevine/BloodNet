@@ -1,0 +1,865 @@
+Month,Hospital,Location,Blood Type,Units Available,Units Needed
+2024-01,Kigali General Hospital,Kigali,A+,24,22.0
+2024-01,Kigali General Hospital,Kigali,A−,22,18.0
+2024-01,Kigali General Hospital,Kigali,B+,18,21.0
+2024-01,Kigali General Hospital,Kigali,B−,24,41.0
+2024-01,Kigali General Hospital,Kigali,AB+,17,32.0
+2024-01,Kigali General Hospital,Kigali,AB−,29,23.0
+2024-01,Kigali General Hospital,Kigali,O+,14,22.0
+2024-01,Kigali General Hospital,Kigali,O−,12,5.0
+2024-01,Butare University Hospital,Huye,A+,23,22.0
+2024-01,Butare University Hospital,Huye,A−,15,33.0
+2024-01,Butare University Hospital,Huye,B+,19,18.0
+2024-01,Butare University Hospital,Huye,B−,22,23.0
+2024-01,Butare University Hospital,Huye,AB+,32,52.0
+2024-01,Butare University Hospital,Huye,AB−,23,34.0
+2024-01,Butare University Hospital,Huye,O+,25,23.0
+2024-01,Butare University Hospital,Huye,O−,unknown,16.0
+2024-01,Muhima Hospital,Kigali,A+,22,40.0
+2024-01,Muhima Hospital,Kigali,A−,17,9.0
+2024-01,Muhima Hospital,Kigali,B+,19,14.0
+2024-01,Muhima Hospital,Kigali,B−,24,26.0
+2024-01,Muhima Hospital,Kigali,AB+,27,25.0
+2024-01,Muhima Hospital,Kigali,AB−,,
+2024-01,Muhima Hospital,Kigali,O+,,
+2024-01,Muhima Hospital,Kigali,O−,,
+2024-01,Ruhengeri Hospital,Musanze,A+,29,42.0
+2024-01,Ruhengeri Hospital,Musanze,A−,22,35.0
+2024-01,Ruhengeri Hospital,Musanze,B+,22,33.0
+2024-01,Ruhengeri Hospital,Musanze,B−,16,12.0
+2024-01,Ruhengeri Hospital,Musanze,AB+,11,2.0
+2024-01,Ruhengeri Hospital,Musanze,AB−,26,24.0
+2024-01,Ruhengeri Hospital,Musanze,O+,,
+2024-01,Ruhengeri Hospital,Musanze,O−,19,33.0
+2024-01,Kibuye Hospital,Karongi,A+,19,30.0
+2024-01,Kibuye Hospital,Karongi,A−,25,44.0
+2024-01,Kibuye Hospital,Karongi,B+,16,20.0
+2024-01,Kibuye Hospital,Karongi,B−,18,29.0
+2024-01,Kibuye Hospital,Karongi,AB+,20,33.0
+2024-01,Kibuye Hospital,Karongi,AB−,29,48.0
+2024-01,Kibuye Hospital,Karongi,O+,,
+2024-01,Kibuye Hospital,Karongi,O−,24,43.0
+2024-01,Gisenyi Hospital,Rubavu,A+,20,39.0
+2024-01,Gisenyi Hospital,Rubavu,A−,23,14.0
+2024-01,Gisenyi Hospital,Rubavu,B+,22,41.0
+2024-01,Gisenyi Hospital,Rubavu,B−,unknown,18.0
+2024-01,Gisenyi Hospital,Rubavu,AB+,22,23.0
+2024-01,Gisenyi Hospital,Rubavu,AB−,18,32.0
+2024-01,Gisenyi Hospital,Rubavu,O+,25,44.0
+2024-01,Gisenyi Hospital,Rubavu,O−,20,26.0
+2024-01,Nyagatare District Hospital,Nyagatare,A+,22,41.0
+2024-01,Nyagatare District Hospital,Nyagatare,A−,27,33.0
+2024-01,Nyagatare District Hospital,Nyagatare,B+,25,38.0
+2024-01,Nyagatare District Hospital,Nyagatare,B−,21,25.0
+2024-01,Nyagatare District Hospital,Nyagatare,AB+,24,41.0
+2024-01,Nyagatare District Hospital,Nyagatare,AB−,21,32.0
+2024-01,Nyagatare District Hospital,Nyagatare,O+,22,36.0
+2024-01,Nyagatare District Hospital,Nyagatare,O−,17,20.0
+2024-01,Kabgayi Hospital,Muhanga,A+,21,41.0
+2024-01,Kabgayi Hospital,Muhanga,A−,34,43.0
+2024-01,Kabgayi Hospital,Muhanga,B+,19,16.0
+2024-01,Kabgayi Hospital,Muhanga,B−,,
+2024-01,Kabgayi Hospital,Muhanga,AB+,16,9.0
+2024-01,Kabgayi Hospital,Muhanga,AB−,31,35.0
+2024-01,Kabgayi Hospital,Muhanga,O+,20,19.0
+2024-01,Kabgayi Hospital,Muhanga,O−,16,9.0
+2024-01,Byumba Hospital,Gicumbi,A+,16,36.0
+2024-01,Byumba Hospital,Gicumbi,A−,27,18.0
+2024-01,Byumba Hospital,Gicumbi,B+,20,10.0
+2024-01,Byumba Hospital,Gicumbi,B−,23,16.0
+2024-01,Byumba Hospital,Gicumbi,AB+,14,27.0
+2024-01,Byumba Hospital,Gicumbi,AB−,29,33.0
+2024-01,Byumba Hospital,Gicumbi,O+,27,46.0
+2024-01,Byumba Hospital,Gicumbi,O−,17,7.0
+2024-02,Kigali General Hospital,Kigali,A+,16,13.0
+2024-02,Kigali General Hospital,Kigali,A−,,
+2024-02,Kigali General Hospital,Kigali,B+,17,29.0
+2024-02,Kigali General Hospital,Kigali,B−,15,33.0
+2024-02,Kigali General Hospital,Kigali,AB+,17,18.0
+2024-02,Kigali General Hospital,Kigali,AB−,18,16.0
+2024-02,Kigali General Hospital,Kigali,O+,19,36.0
+2024-02,Kigali General Hospital,Kigali,O−,18,17.0
+2024-02,Butare University Hospital,Huye,A+,24,16.0
+2024-02,Butare University Hospital,Huye,A−,24,24.0
+2024-02,Butare University Hospital,Huye,B+,15,21.0
+2024-02,Butare University Hospital,Huye,B−,17,7.0
+2024-02,Butare University Hospital,Huye,AB+,12,30.0
+2024-02,Butare University Hospital,Huye,AB−,17,27.0
+2024-02,Butare University Hospital,Huye,O+,16,32.0
+2024-02,Butare University Hospital,Huye,O−,22,17.0
+2024-02,Muhima Hospital,Kigali,A+,unknown,46.0
+2024-02,Muhima Hospital,Kigali,A−,17,33.0
+2024-02,Muhima Hospital,Kigali,B+,18,24.0
+2024-02,Muhima Hospital,Kigali,B−,17,7.0
+2024-02,Muhima Hospital,Kigali,AB+,13,10.0
+2024-02,Muhima Hospital,Kigali,AB−,19,10.0
+2024-02,Muhima Hospital,Kigali,O+,21,41.0
+2024-02,Muhima Hospital,Kigali,O−,20,22.0
+2024-02,Ruhengeri Hospital,Musanze,A+,27,37.0
+2024-02,Ruhengeri Hospital,Musanze,A−,23,38.0
+2024-02,Ruhengeri Hospital,Musanze,B+,31,34.0
+2024-02,Ruhengeri Hospital,Musanze,B−,18,13.0
+2024-02,Ruhengeri Hospital,Musanze,AB+,23,26.0
+2024-02,Ruhengeri Hospital,Musanze,AB−,25,33.0
+2024-02,Ruhengeri Hospital,Musanze,O+,24,39.0
+2024-02,Ruhengeri Hospital,Musanze,O−,20,13.0
+2024-02,Kibuye Hospital,Karongi,A+,13,11.0
+2024-02,Kibuye Hospital,Karongi,A−,21,30.0
+2024-02,Kibuye Hospital,Karongi,B+,12,4.0
+2024-02,Kibuye Hospital,Karongi,B−,25,24.0
+2024-02,Kibuye Hospital,Karongi,AB+,27,30.0
+2024-02,Kibuye Hospital,Karongi,AB−,19,12.0
+2024-02,Kibuye Hospital,Karongi,O+,20,33.0
+2024-02,Kibuye Hospital,Karongi,O−,19,26.0
+2024-02,Gisenyi Hospital,Rubavu,A+,22,12.0
+2024-02,Gisenyi Hospital,Rubavu,A−,20,33.0
+2024-02,Gisenyi Hospital,Rubavu,B+,15,6.0
+2024-02,Gisenyi Hospital,Rubavu,B−,16,8.0
+2024-02,Gisenyi Hospital,Rubavu,AB+,26,27.0
+2024-02,Gisenyi Hospital,Rubavu,AB−,28,37.0
+2024-02,Gisenyi Hospital,Rubavu,O+,19,19.0
+2024-02,Gisenyi Hospital,Rubavu,O−,17,8.0
+2024-02,Nyagatare District Hospital,Nyagatare,A+,20,15.0
+2024-02,Nyagatare District Hospital,Nyagatare,A−,13,20.0
+2024-02,Nyagatare District Hospital,Nyagatare,B+,22,24.0
+2024-02,Nyagatare District Hospital,Nyagatare,B−,20,40.0
+2024-02,Nyagatare District Hospital,Nyagatare,AB+,19,11.0
+2024-02,Nyagatare District Hospital,Nyagatare,AB−,19,35.0
+2024-02,Nyagatare District Hospital,Nyagatare,O+,20,18.0
+2024-02,Nyagatare District Hospital,Nyagatare,O−,12,27.0
+2024-02,Kabgayi Hospital,Muhanga,A+,22,27.0
+2024-02,Kabgayi Hospital,Muhanga,A−,19,24.0
+2024-02,Kabgayi Hospital,Muhanga,B+,22,13.0
+2024-02,Kabgayi Hospital,Muhanga,B−,19,22.0
+2024-02,Kabgayi Hospital,Muhanga,AB+,17,23.0
+2024-02,Kabgayi Hospital,Muhanga,AB−,13,24.0
+2024-02,Kabgayi Hospital,Muhanga,O+,14,24.0
+2024-02,Kabgayi Hospital,Muhanga,O−,21,13.0
+2024-02,Byumba Hospital,Gicumbi,A+,,
+2024-02,Byumba Hospital,Gicumbi,A−,23,19.0
+2024-02,Byumba Hospital,Gicumbi,B+,22,17.0
+2024-02,Byumba Hospital,Gicumbi,B−,18,18.0
+2024-02,Byumba Hospital,Gicumbi,AB+,16,10.0
+2024-02,Byumba Hospital,Gicumbi,AB−,17,29.0
+2024-02,Byumba Hospital,Gicumbi,O+,19,10.0
+2024-02,Byumba Hospital,Gicumbi,O−,24,41.0
+2024-03,Kigali General Hospital,Kigali,A+,15,19.0
+2024-03,Kigali General Hospital,Kigali,A−,23,26.0
+2024-03,Kigali General Hospital,Kigali,B+,17,37.0
+2024-03,Kigali General Hospital,Kigali,B−,21,35.0
+2024-03,Kigali General Hospital,Kigali,AB+,16,27.0
+2024-03,Kigali General Hospital,Kigali,AB−,24,43.0
+2024-03,Kigali General Hospital,Kigali,O+,17,28.0
+2024-03,Kigali General Hospital,Kigali,O−,14,33.0
+2024-03,Butare University Hospital,Huye,A+,17,11.0
+2024-03,Butare University Hospital,Huye,A−,,
+2024-03,Butare University Hospital,Huye,B+,18,14.0
+2024-03,Butare University Hospital,Huye,B−,23,16.0
+2024-03,Butare University Hospital,Huye,AB+,19,28.0
+2024-03,Butare University Hospital,Huye,AB−,17,34.0
+2024-03,Butare University Hospital,Huye,O+,18,22.0
+2024-03,Butare University Hospital,Huye,O−,17,9.0
+2024-03,Muhima Hospital,Kigali,A+,25,19.0
+2024-03,Muhima Hospital,Kigali,A−,unknown,
+2024-03,Muhima Hospital,Kigali,B+,17,33.0
+2024-03,Muhima Hospital,Kigali,B−,23,14.0
+2024-03,Muhima Hospital,Kigali,AB+,20,11.0
+2024-03,Muhima Hospital,Kigali,AB−,19,35.0
+2024-03,Muhima Hospital,Kigali,O+,23,43.0
+2024-03,Muhima Hospital,Kigali,O−,15,26.0
+2024-03,Ruhengeri Hospital,Musanze,A+,20,23.0
+2024-03,Ruhengeri Hospital,Musanze,A−,20,14.0
+2024-03,Ruhengeri Hospital,Musanze,B+,18,20.0
+2024-03,Ruhengeri Hospital,Musanze,B−,13,23.0
+2024-03,Ruhengeri Hospital,Musanze,AB+,,
+2024-03,Ruhengeri Hospital,Musanze,AB−,26,24.0
+2024-03,Ruhengeri Hospital,Musanze,O+,21,41.0
+2024-03,Ruhengeri Hospital,Musanze,O−,15,21.0
+2024-03,Kibuye Hospital,Karongi,A+,16,8.0
+2024-03,Kibuye Hospital,Karongi,A−,15,29.0
+2024-03,Kibuye Hospital,Karongi,B+,19,14.0
+2024-03,Kibuye Hospital,Karongi,B−,23,33.0
+2024-03,Kibuye Hospital,Karongi,AB+,15,30.0
+2024-03,Kibuye Hospital,Karongi,AB−,13,3.0
+2024-03,Kibuye Hospital,Karongi,O+,19,14.0
+2024-03,Kibuye Hospital,Karongi,O−,25,43.0
+2024-03,Gisenyi Hospital,Rubavu,A+,23,40.0
+2024-03,Gisenyi Hospital,Rubavu,A−,18,24.0
+2024-03,Gisenyi Hospital,Rubavu,B+,18,20.0
+2024-03,Gisenyi Hospital,Rubavu,B−,15,30.0
+2024-03,Gisenyi Hospital,Rubavu,AB+,18,32.0
+2024-03,Gisenyi Hospital,Rubavu,AB−,unknown,13.0
+2024-03,Gisenyi Hospital,Rubavu,O+,18,36.0
+2024-03,Gisenyi Hospital,Rubavu,O−,20,17.0
+2024-03,Nyagatare District Hospital,Nyagatare,A+,20,30.0
+2024-03,Nyagatare District Hospital,Nyagatare,A−,unknown,20.0
+2024-03,Nyagatare District Hospital,Nyagatare,B+,20,14.0
+2024-03,Nyagatare District Hospital,Nyagatare,B−,13,30.0
+2024-03,Nyagatare District Hospital,Nyagatare,AB+,21,16.0
+2024-03,Nyagatare District Hospital,Nyagatare,AB−,17,7.0
+2024-03,Nyagatare District Hospital,Nyagatare,O+,24,27.0
+2024-03,Nyagatare District Hospital,Nyagatare,O−,19,21.0
+2024-03,Kabgayi Hospital,Muhanga,A+,21,17.0
+2024-03,Kabgayi Hospital,Muhanga,A−,12,24.0
+2024-03,Kabgayi Hospital,Muhanga,B+,23,29.0
+2024-03,Kabgayi Hospital,Muhanga,B−,,
+2024-03,Kabgayi Hospital,Muhanga,AB+,19,26.0
+2024-03,Kabgayi Hospital,Muhanga,AB−,19,38.0
+2024-03,Kabgayi Hospital,Muhanga,O+,18,30.0
+2024-03,Kabgayi Hospital,Muhanga,O−,24,17.0
+2024-03,Byumba Hospital,Gicumbi,A+,15,30.0
+2024-03,Byumba Hospital,Gicumbi,A−,15,23.0
+2024-03,Byumba Hospital,Gicumbi,B+,20,36.0
+2024-03,Byumba Hospital,Gicumbi,B−,unknown,24.0
+2024-03,Byumba Hospital,Gicumbi,AB+,13,10.0
+2024-03,Byumba Hospital,Gicumbi,AB−,21,23.0
+2024-03,Byumba Hospital,Gicumbi,O+,32,49.0
+2024-03,Byumba Hospital,Gicumbi,O−,unknown,37.0
+2024-04,Kigali General Hospital,Kigali,A+,16,18.0
+2024-04,Kigali General Hospital,Kigali,A−,14,11.0
+2024-04,Kigali General Hospital,Kigali,B+,14,4.0
+2024-04,Kigali General Hospital,Kigali,B−,20,39.0
+2024-04,Kigali General Hospital,Kigali,AB+,17,18.0
+2024-04,Kigali General Hospital,Kigali,AB−,18,22.0
+2024-04,Kigali General Hospital,Kigali,O+,17,20.0
+2024-04,Kigali General Hospital,Kigali,O−,18,9.0
+2024-04,Butare University Hospital,Huye,A+,24,19.0
+2024-04,Butare University Hospital,Huye,A−,14,13.0
+2024-04,Butare University Hospital,Huye,B+,19,15.0
+2024-04,Butare University Hospital,Huye,B−,,
+2024-04,Butare University Hospital,Huye,AB+,21,13.0
+2024-04,Butare University Hospital,Huye,AB−,24,17.0
+2024-04,Butare University Hospital,Huye,O+,14,10.0
+2024-04,Butare University Hospital,Huye,O−,22,15.0
+2024-04,Muhima Hospital,Kigali,A+,21,28.0
+2024-04,Muhima Hospital,Kigali,A−,14,29.0
+2024-04,Muhima Hospital,Kigali,B+,19,19.0
+2024-04,Muhima Hospital,Kigali,B−,31,44.0
+2024-04,Muhima Hospital,Kigali,AB+,15,13.0
+2024-04,Muhima Hospital,Kigali,AB−,unknown,35.0
+2024-04,Muhima Hospital,Kigali,O+,20,11.0
+2024-04,Muhima Hospital,Kigali,O−,18,9.0
+2024-04,Ruhengeri Hospital,Musanze,A+,18,10.0
+2024-04,Ruhengeri Hospital,Musanze,A−,21,25.0
+2024-04,Ruhengeri Hospital,Musanze,B+,19,9.0
+2024-04,Ruhengeri Hospital,Musanze,B−,22,34.0
+2024-04,Ruhengeri Hospital,Musanze,AB+,27,43.0
+2024-04,Ruhengeri Hospital,Musanze,AB−,19,26.0
+2024-04,Ruhengeri Hospital,Musanze,O+,18,12.0
+2024-04,Ruhengeri Hospital,Musanze,O−,22,31.0
+2024-04,Kibuye Hospital,Karongi,A+,28,38.0
+2024-04,Kibuye Hospital,Karongi,A−,22,41.0
+2024-04,Kibuye Hospital,Karongi,B+,22,23.0
+2024-04,Kibuye Hospital,Karongi,B−,27,41.0
+2024-04,Kibuye Hospital,Karongi,AB+,unknown,34.0
+2024-04,Kibuye Hospital,Karongi,AB−,24,25.0
+2024-04,Kibuye Hospital,Karongi,O+,24,25.0
+2024-04,Kibuye Hospital,Karongi,O−,30,47.0
+2024-04,Gisenyi Hospital,Rubavu,A+,18,23.0
+2024-04,Gisenyi Hospital,Rubavu,A−,25,15.0
+2024-04,Gisenyi Hospital,Rubavu,B+,22,26.0
+2024-04,Gisenyi Hospital,Rubavu,B−,26,18.0
+2024-04,Gisenyi Hospital,Rubavu,AB+,24,39.0
+2024-04,Gisenyi Hospital,Rubavu,AB−,,
+2024-04,Gisenyi Hospital,Rubavu,O+,21,17.0
+2024-04,Gisenyi Hospital,Rubavu,O−,17,25.0
+2024-04,Nyagatare District Hospital,Nyagatare,A+,16,34.0
+2024-04,Nyagatare District Hospital,Nyagatare,A−,20,13.0
+2024-04,Nyagatare District Hospital,Nyagatare,B+,27,41.0
+2024-04,Nyagatare District Hospital,Nyagatare,B−,28,37.0
+2024-04,Nyagatare District Hospital,Nyagatare,AB+,15,22.0
+2024-04,Nyagatare District Hospital,Nyagatare,AB−,21,17.0
+2024-04,Nyagatare District Hospital,Nyagatare,O+,19,35.0
+2024-04,Nyagatare District Hospital,Nyagatare,O−,21,27.0
+2024-04,Kabgayi Hospital,Muhanga,A+,23,17.0
+2024-04,Kabgayi Hospital,Muhanga,A−,18,17.0
+2024-04,Kabgayi Hospital,Muhanga,B+,24,37.0
+2024-04,Kabgayi Hospital,Muhanga,B−,14,15.0
+2024-04,Kabgayi Hospital,Muhanga,AB+,18,34.0
+2024-04,Kabgayi Hospital,Muhanga,AB−,,
+2024-04,Kabgayi Hospital,Muhanga,O+,16,14.0
+2024-04,Kabgayi Hospital,Muhanga,O−,20,21.0
+2024-04,Byumba Hospital,Gicumbi,A+,20,12.0
+2024-04,Byumba Hospital,Gicumbi,A−,17,7.0
+2024-04,Byumba Hospital,Gicumbi,B+,23,41.0
+2024-04,Byumba Hospital,Gicumbi,B−,19,26.0
+2024-04,Byumba Hospital,Gicumbi,AB+,24,14.0
+2024-04,Byumba Hospital,Gicumbi,AB−,19,26.0
+2024-04,Byumba Hospital,Gicumbi,O+,28,26.0
+2024-04,Byumba Hospital,Gicumbi,O−,25,23.0
+2024-05,Kigali General Hospital,Kigali,A+,24,27.0
+2024-05,Kigali General Hospital,Kigali,A−,13,22.0
+2024-05,Kigali General Hospital,Kigali,B+,19,15.0
+2024-05,Kigali General Hospital,Kigali,B−,23,36.0
+2024-05,Kigali General Hospital,Kigali,AB+,21,31.0
+2024-05,Kigali General Hospital,Kigali,AB−,13,32.0
+2024-05,Kigali General Hospital,Kigali,O+,18,8.0
+2024-05,Kigali General Hospital,Kigali,O−,12,27.0
+2024-05,Butare University Hospital,Huye,A+,29,25.0
+2024-05,Butare University Hospital,Huye,A−,22,23.0
+2024-05,Butare University Hospital,Huye,B+,13,20.0
+2024-05,Butare University Hospital,Huye,B−,16,22.0
+2024-05,Butare University Hospital,Huye,AB+,29,30.0
+2024-05,Butare University Hospital,Huye,AB−,unknown,
+2024-05,Butare University Hospital,Huye,O+,20,26.0
+2024-05,Butare University Hospital,Huye,O−,15,29.0
+2024-05,Muhima Hospital,Kigali,A+,12,8.0
+2024-05,Muhima Hospital,Kigali,A−,20,15.0
+2024-05,Muhima Hospital,Kigali,B+,28,30.0
+2024-05,Muhima Hospital,Kigali,B−,18,32.0
+2024-05,Muhima Hospital,Kigali,AB+,30,23.0
+2024-05,Muhima Hospital,Kigali,AB−,,
+2024-05,Muhima Hospital,Kigali,O+,14,17.0
+2024-05,Muhima Hospital,Kigali,O−,19,32.0
+2024-05,Ruhengeri Hospital,Musanze,A+,29,24.0
+2024-05,Ruhengeri Hospital,Musanze,A−,,
+2024-05,Ruhengeri Hospital,Musanze,B+,16,25.0
+2024-05,Ruhengeri Hospital,Musanze,B−,16,14.0
+2024-05,Ruhengeri Hospital,Musanze,AB+,21,32.0
+2024-05,Ruhengeri Hospital,Musanze,AB−,15,23.0
+2024-05,Ruhengeri Hospital,Musanze,O+,23,29.0
+2024-05,Ruhengeri Hospital,Musanze,O−,13,29.0
+2024-05,Kibuye Hospital,Karongi,A+,23,24.0
+2024-05,Kibuye Hospital,Karongi,A−,16,26.0
+2024-05,Kibuye Hospital,Karongi,B+,20,26.0
+2024-05,Kibuye Hospital,Karongi,B−,25,32.0
+2024-05,Kibuye Hospital,Karongi,AB+,28,38.0
+2024-05,Kibuye Hospital,Karongi,AB−,22,42.0
+2024-05,Kibuye Hospital,Karongi,O+,20,31.0
+2024-05,Kibuye Hospital,Karongi,O−,19,39.0
+2024-05,Gisenyi Hospital,Rubavu,A+,,
+2024-05,Gisenyi Hospital,Rubavu,A−,22,32.0
+2024-05,Gisenyi Hospital,Rubavu,B+,,
+2024-05,Gisenyi Hospital,Rubavu,B−,22,23.0
+2024-05,Gisenyi Hospital,Rubavu,AB+,19,33.0
+2024-05,Gisenyi Hospital,Rubavu,AB−,17,16.0
+2024-05,Gisenyi Hospital,Rubavu,O+,21,16.0
+2024-05,Gisenyi Hospital,Rubavu,O−,19,37.0
+2024-05,Nyagatare District Hospital,Nyagatare,A+,,
+2024-05,Nyagatare District Hospital,Nyagatare,A−,20,39.0
+2024-05,Nyagatare District Hospital,Nyagatare,B+,26,29.0
+2024-05,Nyagatare District Hospital,Nyagatare,B−,18,8.0
+2024-05,Nyagatare District Hospital,Nyagatare,AB+,22,20.0
+2024-05,Nyagatare District Hospital,Nyagatare,AB−,27,24.0
+2024-05,Nyagatare District Hospital,Nyagatare,O+,unknown,16.0
+2024-05,Nyagatare District Hospital,Nyagatare,O−,23,33.0
+2024-05,Kabgayi Hospital,Muhanga,A+,19,38.0
+2024-05,Kabgayi Hospital,Muhanga,A−,29,20.0
+2024-05,Kabgayi Hospital,Muhanga,B+,13,30.0
+2024-05,Kabgayi Hospital,Muhanga,B−,,
+2024-05,Kabgayi Hospital,Muhanga,AB+,15,35.0
+2024-05,Kabgayi Hospital,Muhanga,AB−,15,12.0
+2024-05,Kabgayi Hospital,Muhanga,O+,17,9.0
+2024-05,Kabgayi Hospital,Muhanga,O−,,
+2024-05,Byumba Hospital,Gicumbi,A+,29,43.0
+2024-05,Byumba Hospital,Gicumbi,A−,23,38.0
+2024-05,Byumba Hospital,Gicumbi,B+,17,30.0
+2024-05,Byumba Hospital,Gicumbi,B−,,
+2024-05,Byumba Hospital,Gicumbi,AB+,23,37.0
+2024-05,Byumba Hospital,Gicumbi,AB−,18,33.0
+2024-05,Byumba Hospital,Gicumbi,O+,12,8.0
+2024-05,Byumba Hospital,Gicumbi,O−,24,23.0
+2024-06,Kigali General Hospital,Kigali,A+,19,27.0
+2024-06,Kigali General Hospital,Kigali,A−,27,26.0
+2024-06,Kigali General Hospital,Kigali,B+,26,27.0
+2024-06,Kigali General Hospital,Kigali,B−,10,7.0
+2024-06,Kigali General Hospital,Kigali,AB+,25,33.0
+2024-06,Kigali General Hospital,Kigali,AB−,26,34.0
+2024-06,Kigali General Hospital,Kigali,O+,17,21.0
+2024-06,Kigali General Hospital,Kigali,O−,17,21.0
+2024-06,Butare University Hospital,Huye,A+,14,33.0
+2024-06,Butare University Hospital,Huye,A−,22,31.0
+2024-06,Butare University Hospital,Huye,B+,25,31.0
+2024-06,Butare University Hospital,Huye,B−,18,20.0
+2024-06,Butare University Hospital,Huye,AB+,22,18.0
+2024-06,Butare University Hospital,Huye,AB−,25,40.0
+2024-06,Butare University Hospital,Huye,O+,21,27.0
+2024-06,Butare University Hospital,Huye,O−,,
+2024-06,Muhima Hospital,Kigali,A+,17,16.0
+2024-06,Muhima Hospital,Kigali,A−,24,25.0
+2024-06,Muhima Hospital,Kigali,B+,unknown,6.0
+2024-06,Muhima Hospital,Kigali,B−,,
+2024-06,Muhima Hospital,Kigali,AB+,29,22.0
+2024-06,Muhima Hospital,Kigali,AB−,19,39.0
+2024-06,Muhima Hospital,Kigali,O+,21,20.0
+2024-06,Muhima Hospital,Kigali,O−,10,26.0
+2024-06,Ruhengeri Hospital,Musanze,A+,unknown,20.0
+2024-06,Ruhengeri Hospital,Musanze,A−,25,44.0
+2024-06,Ruhengeri Hospital,Musanze,B+,unknown,24.0
+2024-06,Ruhengeri Hospital,Musanze,B−,21,26.0
+2024-06,Ruhengeri Hospital,Musanze,AB+,18,35.0
+2024-06,Ruhengeri Hospital,Musanze,AB−,17,34.0
+2024-06,Ruhengeri Hospital,Musanze,O+,24,43.0
+2024-06,Ruhengeri Hospital,Musanze,O−,18,22.0
+2024-06,Kibuye Hospital,Karongi,A+,26,26.0
+2024-06,Kibuye Hospital,Karongi,A−,15,20.0
+2024-06,Kibuye Hospital,Karongi,B+,28,29.0
+2024-06,Kibuye Hospital,Karongi,B−,,
+2024-06,Kibuye Hospital,Karongi,AB+,19,29.0
+2024-06,Kibuye Hospital,Karongi,AB−,19,12.0
+2024-06,Kibuye Hospital,Karongi,O+,22,27.0
+2024-06,Kibuye Hospital,Karongi,O−,25,23.0
+2024-06,Gisenyi Hospital,Rubavu,A+,18,22.0
+2024-06,Gisenyi Hospital,Rubavu,A−,22,39.0
+2024-06,Gisenyi Hospital,Rubavu,B+,21,24.0
+2024-06,Gisenyi Hospital,Rubavu,B−,25,26.0
+2024-06,Gisenyi Hospital,Rubavu,AB+,18,36.0
+2024-06,Gisenyi Hospital,Rubavu,AB−,22,19.0
+2024-06,Gisenyi Hospital,Rubavu,O+,unknown,17.0
+2024-06,Gisenyi Hospital,Rubavu,O−,21,37.0
+2024-06,Nyagatare District Hospital,Nyagatare,A+,,
+2024-06,Nyagatare District Hospital,Nyagatare,A−,26,35.0
+2024-06,Nyagatare District Hospital,Nyagatare,B+,26,34.0
+2024-06,Nyagatare District Hospital,Nyagatare,B−,15,7.0
+2024-06,Nyagatare District Hospital,Nyagatare,AB+,,
+2024-06,Nyagatare District Hospital,Nyagatare,AB−,28,40.0
+2024-06,Nyagatare District Hospital,Nyagatare,O+,24,18.0
+2024-06,Nyagatare District Hospital,Nyagatare,O−,28,43.0
+2024-06,Kabgayi Hospital,Muhanga,A+,22,24.0
+2024-06,Kabgayi Hospital,Muhanga,A−,22,34.0
+2024-06,Kabgayi Hospital,Muhanga,B+,18,26.0
+2024-06,Kabgayi Hospital,Muhanga,B−,30,50.0
+2024-06,Kabgayi Hospital,Muhanga,AB+,21,11.0
+2024-06,Kabgayi Hospital,Muhanga,AB−,23,17.0
+2024-06,Kabgayi Hospital,Muhanga,O+,21,22.0
+2024-06,Kabgayi Hospital,Muhanga,O−,26,41.0
+2024-06,Byumba Hospital,Gicumbi,A+,22,38.0
+2024-06,Byumba Hospital,Gicumbi,A−,19,18.0
+2024-06,Byumba Hospital,Gicumbi,B+,20,15.0
+2024-06,Byumba Hospital,Gicumbi,B−,14,13.0
+2024-06,Byumba Hospital,Gicumbi,AB+,21,16.0
+2024-06,Byumba Hospital,Gicumbi,AB−,26,22.0
+2024-06,Byumba Hospital,Gicumbi,O+,,
+2024-06,Byumba Hospital,Gicumbi,O−,29,45.0
+2024-07,Kigali General Hospital,Kigali,A+,24,41.0
+2024-07,Kigali General Hospital,Kigali,A−,15,17.0
+2024-07,Kigali General Hospital,Kigali,B+,22,32.0
+2024-07,Kigali General Hospital,Kigali,B−,22,12.0
+2024-07,Kigali General Hospital,Kigali,AB+,13,11.0
+2024-07,Kigali General Hospital,Kigali,AB−,14,14.0
+2024-07,Kigali General Hospital,Kigali,O+,17,17.0
+2024-07,Kigali General Hospital,Kigali,O−,14,5.0
+2024-07,Butare University Hospital,Huye,A+,18,22.0
+2024-07,Butare University Hospital,Huye,A−,24,37.0
+2024-07,Butare University Hospital,Huye,B+,19,23.0
+2024-07,Butare University Hospital,Huye,B−,25,22.0
+2024-07,Butare University Hospital,Huye,AB+,22,15.0
+2024-07,Butare University Hospital,Huye,AB−,23,22.0
+2024-07,Butare University Hospital,Huye,O+,26,39.0
+2024-07,Butare University Hospital,Huye,O−,22,42.0
+2024-07,Muhima Hospital,Kigali,A+,18,37.0
+2024-07,Muhima Hospital,Kigali,A−,13,16.0
+2024-07,Muhima Hospital,Kigali,B+,19,32.0
+2024-07,Muhima Hospital,Kigali,B−,35,52.0
+2024-07,Muhima Hospital,Kigali,AB+,15,6.0
+2024-07,Muhima Hospital,Kigali,AB−,19,37.0
+2024-07,Muhima Hospital,Kigali,O+,18,23.0
+2024-07,Muhima Hospital,Kigali,O−,21,29.0
+2024-07,Ruhengeri Hospital,Musanze,A+,17,23.0
+2024-07,Ruhengeri Hospital,Musanze,A−,17,26.0
+2024-07,Ruhengeri Hospital,Musanze,B+,19,15.0
+2024-07,Ruhengeri Hospital,Musanze,B−,23,28.0
+2024-07,Ruhengeri Hospital,Musanze,AB+,15,8.0
+2024-07,Ruhengeri Hospital,Musanze,AB−,14,17.0
+2024-07,Ruhengeri Hospital,Musanze,O+,21,25.0
+2024-07,Ruhengeri Hospital,Musanze,O−,,
+2024-07,Kibuye Hospital,Karongi,A+,19,11.0
+2024-07,Kibuye Hospital,Karongi,A−,,
+2024-07,Kibuye Hospital,Karongi,B+,23,16.0
+2024-07,Kibuye Hospital,Karongi,B−,18,34.0
+2024-07,Kibuye Hospital,Karongi,AB+,21,16.0
+2024-07,Kibuye Hospital,Karongi,AB−,27,41.0
+2024-07,Kibuye Hospital,Karongi,O+,19,26.0
+2024-07,Kibuye Hospital,Karongi,O−,23,37.0
+2024-07,Gisenyi Hospital,Rubavu,A+,21,15.0
+2024-07,Gisenyi Hospital,Rubavu,A−,15,35.0
+2024-07,Gisenyi Hospital,Rubavu,B+,20,30.0
+2024-07,Gisenyi Hospital,Rubavu,B−,20,32.0
+2024-07,Gisenyi Hospital,Rubavu,AB+,,
+2024-07,Gisenyi Hospital,Rubavu,AB−,26,18.0
+2024-07,Gisenyi Hospital,Rubavu,O+,21,29.0
+2024-07,Gisenyi Hospital,Rubavu,O−,25,40.0
+2024-07,Nyagatare District Hospital,Nyagatare,A+,26,30.0
+2024-07,Nyagatare District Hospital,Nyagatare,A−,23,18.0
+2024-07,Nyagatare District Hospital,Nyagatare,B+,17,24.0
+2024-07,Nyagatare District Hospital,Nyagatare,B−,18,21.0
+2024-07,Nyagatare District Hospital,Nyagatare,AB+,16,31.0
+2024-07,Nyagatare District Hospital,Nyagatare,AB−,14,18.0
+2024-07,Nyagatare District Hospital,Nyagatare,O+,18,21.0
+2024-07,Nyagatare District Hospital,Nyagatare,O−,13,20.0
+2024-07,Kabgayi Hospital,Muhanga,A+,28,39.0
+2024-07,Kabgayi Hospital,Muhanga,A−,18,20.0
+2024-07,Kabgayi Hospital,Muhanga,B+,15,31.0
+2024-07,Kabgayi Hospital,Muhanga,B−,12,3.0
+2024-07,Kabgayi Hospital,Muhanga,AB+,,
+2024-07,Kabgayi Hospital,Muhanga,AB−,25,24.0
+2024-07,Kabgayi Hospital,Muhanga,O+,17,27.0
+2024-07,Kabgayi Hospital,Muhanga,O−,20,39.0
+2024-07,Byumba Hospital,Gicumbi,A+,16,26.0
+2024-07,Byumba Hospital,Gicumbi,A−,22,24.0
+2024-07,Byumba Hospital,Gicumbi,B+,15,30.0
+2024-07,Byumba Hospital,Gicumbi,B−,26,16.0
+2024-07,Byumba Hospital,Gicumbi,AB+,,
+2024-07,Byumba Hospital,Gicumbi,AB−,24,19.0
+2024-07,Byumba Hospital,Gicumbi,O+,19,14.0
+2024-07,Byumba Hospital,Gicumbi,O−,19,10.0
+2024-08,Kigali General Hospital,Kigali,A+,13,18.0
+2024-08,Kigali General Hospital,Kigali,A−,15,13.0
+2024-08,Kigali General Hospital,Kigali,B+,18,20.0
+2024-08,Kigali General Hospital,Kigali,B−,17,35.0
+2024-08,Kigali General Hospital,Kigali,AB+,17,15.0
+2024-08,Kigali General Hospital,Kigali,AB−,18,10.0
+2024-08,Kigali General Hospital,Kigali,O+,17,26.0
+2024-08,Kigali General Hospital,Kigali,O−,18,8.0
+2024-08,Butare University Hospital,Huye,A+,18,19.0
+2024-08,Butare University Hospital,Huye,A−,21,16.0
+2024-08,Butare University Hospital,Huye,B+,15,10.0
+2024-08,Butare University Hospital,Huye,B−,15,9.0
+2024-08,Butare University Hospital,Huye,AB+,17,10.0
+2024-08,Butare University Hospital,Huye,AB−,20,10.0
+2024-08,Butare University Hospital,Huye,O+,25,18.0
+2024-08,Butare University Hospital,Huye,O−,,
+2024-08,Muhima Hospital,Kigali,A+,18,33.0
+2024-08,Muhima Hospital,Kigali,A−,24,26.0
+2024-08,Muhima Hospital,Kigali,B+,18,8.0
+2024-08,Muhima Hospital,Kigali,B−,12,14.0
+2024-08,Muhima Hospital,Kigali,AB+,20,40.0
+2024-08,Muhima Hospital,Kigali,AB−,,
+2024-08,Muhima Hospital,Kigali,O+,19,16.0
+2024-08,Muhima Hospital,Kigali,O−,21,16.0
+2024-08,Ruhengeri Hospital,Musanze,A+,28,40.0
+2024-08,Ruhengeri Hospital,Musanze,A−,23,36.0
+2024-08,Ruhengeri Hospital,Musanze,B+,18,21.0
+2024-08,Ruhengeri Hospital,Musanze,B−,17,31.0
+2024-08,Ruhengeri Hospital,Musanze,AB+,26,34.0
+2024-08,Ruhengeri Hospital,Musanze,AB−,21,39.0
+2024-08,Ruhengeri Hospital,Musanze,O+,27,20.0
+2024-08,Ruhengeri Hospital,Musanze,O−,28,22.0
+2024-08,Kibuye Hospital,Karongi,A+,15,20.0
+2024-08,Kibuye Hospital,Karongi,A−,,
+2024-08,Kibuye Hospital,Karongi,B+,15,12.0
+2024-08,Kibuye Hospital,Karongi,B−,23,38.0
+2024-08,Kibuye Hospital,Karongi,AB+,11,9.0
+2024-08,Kibuye Hospital,Karongi,AB−,24,29.0
+2024-08,Kibuye Hospital,Karongi,O+,16,28.0
+2024-08,Kibuye Hospital,Karongi,O−,22,17.0
+2024-08,Gisenyi Hospital,Rubavu,A+,,
+2024-08,Gisenyi Hospital,Rubavu,A−,21,38.0
+2024-08,Gisenyi Hospital,Rubavu,B+,24,24.0
+2024-08,Gisenyi Hospital,Rubavu,B−,23,18.0
+2024-08,Gisenyi Hospital,Rubavu,AB+,13,21.0
+2024-08,Gisenyi Hospital,Rubavu,AB−,23,37.0
+2024-08,Gisenyi Hospital,Rubavu,O+,18,21.0
+2024-08,Gisenyi Hospital,Rubavu,O−,22,14.0
+2024-08,Nyagatare District Hospital,Nyagatare,A+,16,15.0
+2024-08,Nyagatare District Hospital,Nyagatare,A−,16,18.0
+2024-08,Nyagatare District Hospital,Nyagatare,B+,21,25.0
+2024-08,Nyagatare District Hospital,Nyagatare,B−,28,36.0
+2024-08,Nyagatare District Hospital,Nyagatare,AB+,14,30.0
+2024-08,Nyagatare District Hospital,Nyagatare,AB−,19,21.0
+2024-08,Nyagatare District Hospital,Nyagatare,O+,24,23.0
+2024-08,Nyagatare District Hospital,Nyagatare,O−,22,23.0
+2024-08,Kabgayi Hospital,Muhanga,A+,18,12.0
+2024-08,Kabgayi Hospital,Muhanga,A−,17,25.0
+2024-08,Kabgayi Hospital,Muhanga,B+,18,16.0
+2024-08,Kabgayi Hospital,Muhanga,B−,20,15.0
+2024-08,Kabgayi Hospital,Muhanga,AB+,19,30.0
+2024-08,Kabgayi Hospital,Muhanga,AB−,14,9.0
+2024-08,Kabgayi Hospital,Muhanga,O+,19,9.0
+2024-08,Kabgayi Hospital,Muhanga,O−,,
+2024-08,Byumba Hospital,Gicumbi,A+,17,22.0
+2024-08,Byumba Hospital,Gicumbi,A−,21,35.0
+2024-08,Byumba Hospital,Gicumbi,B+,19,23.0
+2024-08,Byumba Hospital,Gicumbi,B−,21,33.0
+2024-08,Byumba Hospital,Gicumbi,AB+,27,43.0
+2024-08,Byumba Hospital,Gicumbi,AB−,21,20.0
+2024-08,Byumba Hospital,Gicumbi,O+,16,7.0
+2024-08,Byumba Hospital,Gicumbi,O−,29,31.0
+2024-09,Kigali General Hospital,Kigali,A+,30,46.0
+2024-09,Kigali General Hospital,Kigali,A−,18,23.0
+2024-09,Kigali General Hospital,Kigali,B+,unknown,29.0
+2024-09,Kigali General Hospital,Kigali,B−,15,16.0
+2024-09,Kigali General Hospital,Kigali,AB+,23,31.0
+2024-09,Kigali General Hospital,Kigali,AB−,24,30.0
+2024-09,Kigali General Hospital,Kigali,O+,16,22.0
+2024-09,Kigali General Hospital,Kigali,O−,18,16.0
+2024-09,Butare University Hospital,Huye,A+,14,8.0
+2024-09,Butare University Hospital,Huye,A−,27,28.0
+2024-09,Butare University Hospital,Huye,B+,16,24.0
+2024-09,Butare University Hospital,Huye,B−,26,37.0
+2024-09,Butare University Hospital,Huye,AB+,24,40.0
+2024-09,Butare University Hospital,Huye,AB−,13,3.0
+2024-09,Butare University Hospital,Huye,O+,28,39.0
+2024-09,Butare University Hospital,Huye,O−,18,38.0
+2024-09,Muhima Hospital,Kigali,A+,16,34.0
+2024-09,Muhima Hospital,Kigali,A−,22,35.0
+2024-09,Muhima Hospital,Kigali,B+,16,32.0
+2024-09,Muhima Hospital,Kigali,B−,20,33.0
+2024-09,Muhima Hospital,Kigali,AB+,17,11.0
+2024-09,Muhima Hospital,Kigali,AB−,19,32.0
+2024-09,Muhima Hospital,Kigali,O+,29,39.0
+2024-09,Muhima Hospital,Kigali,O−,23,29.0
+2024-09,Ruhengeri Hospital,Musanze,A+,21,18.0
+2024-09,Ruhengeri Hospital,Musanze,A−,22,19.0
+2024-09,Ruhengeri Hospital,Musanze,B+,14,28.0
+2024-09,Ruhengeri Hospital,Musanze,B−,25,43.0
+2024-09,Ruhengeri Hospital,Musanze,AB+,23,27.0
+2024-09,Ruhengeri Hospital,Musanze,AB−,18,12.0
+2024-09,Ruhengeri Hospital,Musanze,O+,,
+2024-09,Ruhengeri Hospital,Musanze,O−,21,19.0
+2024-09,Kibuye Hospital,Karongi,A+,21,22.0
+2024-09,Kibuye Hospital,Karongi,A−,21,31.0
+2024-09,Kibuye Hospital,Karongi,B+,23,14.0
+2024-09,Kibuye Hospital,Karongi,B−,17,20.0
+2024-09,Kibuye Hospital,Karongi,AB+,unknown,39.0
+2024-09,Kibuye Hospital,Karongi,AB−,17,23.0
+2024-09,Kibuye Hospital,Karongi,O+,unknown,27.0
+2024-09,Kibuye Hospital,Karongi,O−,27,18.0
+2024-09,Gisenyi Hospital,Rubavu,A+,16,31.0
+2024-09,Gisenyi Hospital,Rubavu,A−,19,33.0
+2024-09,Gisenyi Hospital,Rubavu,B+,19,39.0
+2024-09,Gisenyi Hospital,Rubavu,B−,13,3.0
+2024-09,Gisenyi Hospital,Rubavu,AB+,17,8.0
+2024-09,Gisenyi Hospital,Rubavu,AB−,23,34.0
+2024-09,Gisenyi Hospital,Rubavu,O+,20,36.0
+2024-09,Gisenyi Hospital,Rubavu,O−,17,23.0
+2024-09,Nyagatare District Hospital,Nyagatare,A+,17,13.0
+2024-09,Nyagatare District Hospital,Nyagatare,A−,25,26.0
+2024-09,Nyagatare District Hospital,Nyagatare,B+,16,28.0
+2024-09,Nyagatare District Hospital,Nyagatare,B−,26,43.0
+2024-09,Nyagatare District Hospital,Nyagatare,AB+,16,15.0
+2024-09,Nyagatare District Hospital,Nyagatare,AB−,27,20.0
+2024-09,Nyagatare District Hospital,Nyagatare,O+,27,24.0
+2024-09,Nyagatare District Hospital,Nyagatare,O−,21,33.0
+2024-09,Kabgayi Hospital,Muhanga,A+,22,23.0
+2024-09,Kabgayi Hospital,Muhanga,A−,19,21.0
+2024-09,Kabgayi Hospital,Muhanga,B+,15,31.0
+2024-09,Kabgayi Hospital,Muhanga,B−,22,32.0
+2024-09,Kabgayi Hospital,Muhanga,AB+,29,19.0
+2024-09,Kabgayi Hospital,Muhanga,AB−,13,17.0
+2024-09,Kabgayi Hospital,Muhanga,O+,22,27.0
+2024-09,Kabgayi Hospital,Muhanga,O−,13,14.0
+2024-09,Byumba Hospital,Gicumbi,A+,20,25.0
+2024-09,Byumba Hospital,Gicumbi,A−,21,21.0
+2024-09,Byumba Hospital,Gicumbi,B+,31,44.0
+2024-09,Byumba Hospital,Gicumbi,B−,24,42.0
+2024-09,Byumba Hospital,Gicumbi,AB+,18,25.0
+2024-09,Byumba Hospital,Gicumbi,AB−,18,34.0
+2024-09,Byumba Hospital,Gicumbi,O+,22,38.0
+2024-09,Byumba Hospital,Gicumbi,O−,19,27.0
+2024-10,Kigali General Hospital,Kigali,A+,17,29.0
+2024-10,Kigali General Hospital,Kigali,A−,17,24.0
+2024-10,Kigali General Hospital,Kigali,B+,22,21.0
+2024-10,Kigali General Hospital,Kigali,B−,20,21.0
+2024-10,Kigali General Hospital,Kigali,AB+,29,37.0
+2024-10,Kigali General Hospital,Kigali,AB−,21,26.0
+2024-10,Kigali General Hospital,Kigali,O+,unknown,16.0
+2024-10,Kigali General Hospital,Kigali,O−,29,25.0
+2024-10,Butare University Hospital,Huye,A+,20,38.0
+2024-10,Butare University Hospital,Huye,A−,19,24.0
+2024-10,Butare University Hospital,Huye,B+,15,5.0
+2024-10,Butare University Hospital,Huye,B−,18,17.0
+2024-10,Butare University Hospital,Huye,AB+,18,14.0
+2024-10,Butare University Hospital,Huye,AB−,22,36.0
+2024-10,Butare University Hospital,Huye,O+,16,19.0
+2024-10,Butare University Hospital,Huye,O−,21,26.0
+2024-10,Muhima Hospital,Kigali,A+,17,10.0
+2024-10,Muhima Hospital,Kigali,A−,24,42.0
+2024-10,Muhima Hospital,Kigali,B+,24,44.0
+2024-10,Muhima Hospital,Kigali,B−,26,16.0
+2024-10,Muhima Hospital,Kigali,AB+,18,16.0
+2024-10,Muhima Hospital,Kigali,AB−,16,16.0
+2024-10,Muhima Hospital,Kigali,O+,23,42.0
+2024-10,Muhima Hospital,Kigali,O−,19,21.0
+2024-10,Ruhengeri Hospital,Musanze,A+,21,12.0
+2024-10,Ruhengeri Hospital,Musanze,A−,19,10.0
+2024-10,Ruhengeri Hospital,Musanze,B+,23,13.0
+2024-10,Ruhengeri Hospital,Musanze,B−,15,32.0
+2024-10,Ruhengeri Hospital,Musanze,AB+,18,24.0
+2024-10,Ruhengeri Hospital,Musanze,AB−,34,47.0
+2024-10,Ruhengeri Hospital,Musanze,O+,16,34.0
+2024-10,Ruhengeri Hospital,Musanze,O−,27,37.0
+2024-10,Kibuye Hospital,Karongi,A+,24,33.0
+2024-10,Kibuye Hospital,Karongi,A−,21,40.0
+2024-10,Kibuye Hospital,Karongi,B+,23,42.0
+2024-10,Kibuye Hospital,Karongi,B−,19,25.0
+2024-10,Kibuye Hospital,Karongi,AB+,21,26.0
+2024-10,Kibuye Hospital,Karongi,AB−,22,16.0
+2024-10,Kibuye Hospital,Karongi,O+,18,16.0
+2024-10,Kibuye Hospital,Karongi,O−,15,33.0
+2024-10,Gisenyi Hospital,Rubavu,A+,,
+2024-10,Gisenyi Hospital,Rubavu,A−,18,32.0
+2024-10,Gisenyi Hospital,Rubavu,B+,14,10.0
+2024-10,Gisenyi Hospital,Rubavu,B−,20,22.0
+2024-10,Gisenyi Hospital,Rubavu,AB+,22,25.0
+2024-10,Gisenyi Hospital,Rubavu,AB−,13,19.0
+2024-10,Gisenyi Hospital,Rubavu,O+,13,7.0
+2024-10,Gisenyi Hospital,Rubavu,O−,22,13.0
+2024-10,Nyagatare District Hospital,Nyagatare,A+,22,41.0
+2024-10,Nyagatare District Hospital,Nyagatare,A−,26,33.0
+2024-10,Nyagatare District Hospital,Nyagatare,B+,18,10.0
+2024-10,Nyagatare District Hospital,Nyagatare,B−,20,18.0
+2024-10,Nyagatare District Hospital,Nyagatare,AB+,12,22.0
+2024-10,Nyagatare District Hospital,Nyagatare,AB−,14,4.0
+2024-10,Nyagatare District Hospital,Nyagatare,O+,27,39.0
+2024-10,Nyagatare District Hospital,Nyagatare,O−,18,19.0
+2024-10,Kabgayi Hospital,Muhanga,A+,16,28.0
+2024-10,Kabgayi Hospital,Muhanga,A−,23,33.0
+2024-10,Kabgayi Hospital,Muhanga,B+,24,14.0
+2024-10,Kabgayi Hospital,Muhanga,B−,23,34.0
+2024-10,Kabgayi Hospital,Muhanga,AB+,22,36.0
+2024-10,Kabgayi Hospital,Muhanga,AB−,19,26.0
+2024-10,Kabgayi Hospital,Muhanga,O+,14,5.0
+2024-10,Kabgayi Hospital,Muhanga,O−,13,14.0
+2024-10,Byumba Hospital,Gicumbi,A+,15,9.0
+2024-10,Byumba Hospital,Gicumbi,A−,,
+2024-10,Byumba Hospital,Gicumbi,B+,19,14.0
+2024-10,Byumba Hospital,Gicumbi,B−,21,40.0
+2024-10,Byumba Hospital,Gicumbi,AB+,22,19.0
+2024-10,Byumba Hospital,Gicumbi,AB−,13,28.0
+2024-10,Byumba Hospital,Gicumbi,O+,19,25.0
+2024-10,Byumba Hospital,Gicumbi,O−,19,13.0
+2024-11,Kigali General Hospital,Kigali,A+,19,14.0
+2024-11,Kigali General Hospital,Kigali,A−,16,20.0
+2024-11,Kigali General Hospital,Kigali,B+,19,31.0
+2024-11,Kigali General Hospital,Kigali,B−,15,18.0
+2024-11,Kigali General Hospital,Kigali,AB+,20,15.0
+2024-11,Kigali General Hospital,Kigali,AB−,20,11.0
+2024-11,Kigali General Hospital,Kigali,O+,,
+2024-11,Kigali General Hospital,Kigali,O−,16,19.0
+2024-11,Butare University Hospital,Huye,A+,27,26.0
+2024-11,Butare University Hospital,Huye,A−,25,15.0
+2024-11,Butare University Hospital,Huye,B+,18,24.0
+2024-11,Butare University Hospital,Huye,B−,20,14.0
+2024-11,Butare University Hospital,Huye,AB+,18,30.0
+2024-11,Butare University Hospital,Huye,AB−,21,26.0
+2024-11,Butare University Hospital,Huye,O+,23,17.0
+2024-11,Butare University Hospital,Huye,O−,22,26.0
+2024-11,Muhima Hospital,Kigali,A+,27,25.0
+2024-11,Muhima Hospital,Kigali,A−,15,28.0
+2024-11,Muhima Hospital,Kigali,B+,29,38.0
+2024-11,Muhima Hospital,Kigali,B−,18,12.0
+2024-11,Muhima Hospital,Kigali,AB+,15,10.0
+2024-11,Muhima Hospital,Kigali,AB−,,
+2024-11,Muhima Hospital,Kigali,O+,26,38.0
+2024-11,Muhima Hospital,Kigali,O−,17,27.0
+2024-11,Ruhengeri Hospital,Musanze,A+,18,10.0
+2024-11,Ruhengeri Hospital,Musanze,A−,16,10.0
+2024-11,Ruhengeri Hospital,Musanze,B+,22,21.0
+2024-11,Ruhengeri Hospital,Musanze,B−,19,22.0
+2024-11,Ruhengeri Hospital,Musanze,AB+,23,23.0
+2024-11,Ruhengeri Hospital,Musanze,AB−,15,31.0
+2024-11,Ruhengeri Hospital,Musanze,O+,25,26.0
+2024-11,Ruhengeri Hospital,Musanze,O−,20,10.0
+2024-11,Kibuye Hospital,Karongi,A+,20,18.0
+2024-11,Kibuye Hospital,Karongi,A−,21,15.0
+2024-11,Kibuye Hospital,Karongi,B+,,
+2024-11,Kibuye Hospital,Karongi,B−,22,18.0
+2024-11,Kibuye Hospital,Karongi,AB+,20,33.0
+2024-11,Kibuye Hospital,Karongi,AB−,27,27.0
+2024-11,Kibuye Hospital,Karongi,O+,20,33.0
+2024-11,Kibuye Hospital,Karongi,O−,16,33.0
+2024-11,Gisenyi Hospital,Rubavu,A+,24,35.0
+2024-11,Gisenyi Hospital,Rubavu,A−,16,23.0
+2024-11,Gisenyi Hospital,Rubavu,B+,25,31.0
+2024-11,Gisenyi Hospital,Rubavu,B−,14,11.0
+2024-11,Gisenyi Hospital,Rubavu,AB+,17,10.0
+2024-11,Gisenyi Hospital,Rubavu,AB−,15,23.0
+2024-11,Gisenyi Hospital,Rubavu,O+,25,34.0
+2024-11,Gisenyi Hospital,Rubavu,O−,28,46.0
+2024-11,Nyagatare District Hospital,Nyagatare,A+,17,10.0
+2024-11,Nyagatare District Hospital,Nyagatare,A−,18,38.0
+2024-11,Nyagatare District Hospital,Nyagatare,B+,18,23.0
+2024-11,Nyagatare District Hospital,Nyagatare,B−,17,16.0
+2024-11,Nyagatare District Hospital,Nyagatare,AB+,18,17.0
+2024-11,Nyagatare District Hospital,Nyagatare,AB−,18,33.0
+2024-11,Nyagatare District Hospital,Nyagatare,O+,19,18.0
+2024-11,Nyagatare District Hospital,Nyagatare,O−,21,26.0
+2024-11,Kabgayi Hospital,Muhanga,A+,unknown,28.0
+2024-11,Kabgayi Hospital,Muhanga,A−,20,28.0
+2024-11,Kabgayi Hospital,Muhanga,B+,8,2.0
+2024-11,Kabgayi Hospital,Muhanga,B−,31,36.0
+2024-11,Kabgayi Hospital,Muhanga,AB+,20,12.0
+2024-11,Kabgayi Hospital,Muhanga,AB−,,
+2024-11,Kabgayi Hospital,Muhanga,O+,19,37.0
+2024-11,Kabgayi Hospital,Muhanga,O−,12,24.0
+2024-11,Byumba Hospital,Gicumbi,A+,15,24.0
+2024-11,Byumba Hospital,Gicumbi,A−,20,17.0
+2024-11,Byumba Hospital,Gicumbi,B+,20,25.0
+2024-11,Byumba Hospital,Gicumbi,B−,18,33.0
+2024-11,Byumba Hospital,Gicumbi,AB+,21,34.0
+2024-11,Byumba Hospital,Gicumbi,AB−,22,25.0
+2024-11,Byumba Hospital,Gicumbi,O+,22,37.0
+2024-11,Byumba Hospital,Gicumbi,O−,20,20.0
+2024-12,Kigali General Hospital,Kigali,A+,29,30.0
+2024-12,Kigali General Hospital,Kigali,A−,19,18.0
+2024-12,Kigali General Hospital,Kigali,B+,26,22.0
+2024-12,Kigali General Hospital,Kigali,B−,25,34.0
+2024-12,Kigali General Hospital,Kigali,AB+,17,20.0
+2024-12,Kigali General Hospital,Kigali,AB−,25,30.0
+2024-12,Kigali General Hospital,Kigali,O+,17,34.0
+2024-12,Kigali General Hospital,Kigali,O−,,
+2024-12,Butare University Hospital,Huye,A+,19,33.0
+2024-12,Butare University Hospital,Huye,A−,16,24.0
+2024-12,Butare University Hospital,Huye,B+,18,25.0
+2024-12,Butare University Hospital,Huye,B−,24,39.0
+2024-12,Butare University Hospital,Huye,AB+,23,42.0
+2024-12,Butare University Hospital,Huye,AB−,21,31.0
+2024-12,Butare University Hospital,Huye,O+,28,27.0
+2024-12,Butare University Hospital,Huye,O−,15,19.0
+2024-12,Muhima Hospital,Kigali,A+,unknown,31.0
+2024-12,Muhima Hospital,Kigali,A−,24,39.0
+2024-12,Muhima Hospital,Kigali,B+,18,21.0
+2024-12,Muhima Hospital,Kigali,B−,19,24.0
+2024-12,Muhima Hospital,Kigali,AB+,17,12.0
+2024-12,Muhima Hospital,Kigali,AB−,29,23.0
+2024-12,Muhima Hospital,Kigali,O+,19,18.0
+2024-12,Muhima Hospital,Kigali,O−,27,44.0
+2024-12,Ruhengeri Hospital,Musanze,A+,21,35.0
+2024-12,Ruhengeri Hospital,Musanze,A−,20,39.0
+2024-12,Ruhengeri Hospital,Musanze,B+,16,21.0
+2024-12,Ruhengeri Hospital,Musanze,B−,14,29.0
+2024-12,Ruhengeri Hospital,Musanze,AB+,12,27.0
+2024-12,Ruhengeri Hospital,Musanze,AB−,20,31.0
+2024-12,Ruhengeri Hospital,Musanze,O+,17,36.0
+2024-12,Ruhengeri Hospital,Musanze,O−,32,32.0
+2024-12,Kibuye Hospital,Karongi,A+,21,16.0
+2024-12,Kibuye Hospital,Karongi,A−,18,13.0
+2024-12,Kibuye Hospital,Karongi,B+,23,23.0
+2024-12,Kibuye Hospital,Karongi,B−,23,14.0
+2024-12,Kibuye Hospital,Karongi,AB+,21,27.0
+2024-12,Kibuye Hospital,Karongi,AB−,24,42.0
+2024-12,Kibuye Hospital,Karongi,O+,23,37.0
+2024-12,Kibuye Hospital,Karongi,O−,26,23.0
+2024-12,Gisenyi Hospital,Rubavu,A+,16,32.0
+2024-12,Gisenyi Hospital,Rubavu,A−,18,22.0
+2024-12,Gisenyi Hospital,Rubavu,B+,14,10.0
+2024-12,Gisenyi Hospital,Rubavu,B−,25,23.0
+2024-12,Gisenyi Hospital,Rubavu,AB+,16,13.0
+2024-12,Gisenyi Hospital,Rubavu,AB−,12,17.0
+2024-12,Gisenyi Hospital,Rubavu,O+,25,33.0
+2024-12,Gisenyi Hospital,Rubavu,O−,17,33.0
+2024-12,Nyagatare District Hospital,Nyagatare,A+,26,23.0
+2024-12,Nyagatare District Hospital,Nyagatare,A−,30,30.0
+2024-12,Nyagatare District Hospital,Nyagatare,B+,23,25.0
+2024-12,Nyagatare District Hospital,Nyagatare,B−,19,33.0
+2024-12,Nyagatare District Hospital,Nyagatare,AB+,25,42.0
+2024-12,Nyagatare District Hospital,Nyagatare,AB−,24,24.0
+2024-12,Nyagatare District Hospital,Nyagatare,O+,18,38.0
+2024-12,Nyagatare District Hospital,Nyagatare,O−,22,37.0
+2024-12,Kabgayi Hospital,Muhanga,A+,16,17.0
+2024-12,Kabgayi Hospital,Muhanga,A−,22,22.0
+2024-12,Kabgayi Hospital,Muhanga,B+,26,26.0
+2024-12,Kabgayi Hospital,Muhanga,B−,28,45.0
+2024-12,Kabgayi Hospital,Muhanga,AB+,24,41.0
+2024-12,Kabgayi Hospital,Muhanga,AB−,15,7.0
+2024-12,Kabgayi Hospital,Muhanga,O+,21,21.0
+2024-12,Kabgayi Hospital,Muhanga,O−,27,40.0
+2024-12,Byumba Hospital,Gicumbi,A+,,
+2024-12,Byumba Hospital,Gicumbi,A−,17,11.0
+2024-12,Byumba Hospital,Gicumbi,B+,17,13.0
+2024-12,Byumba Hospital,Gicumbi,B−,17,8.0
+2024-12,Byumba Hospital,Gicumbi,AB+,17,7.0
+2024-12,Byumba Hospital,Gicumbi,AB−,19,19.0
+2024-12,Byumba Hospital,Gicumbi,O+,24,38.0
+2024-12,Byumba Hospital,Gicumbi,O−,15,20.0
